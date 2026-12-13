@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>03. Concept Prioritization & Selection | Phase 2 UX E-Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand">UX<span>Portfolio</span> <small>Phase 2</small></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="">Overview</a>
+        <a href="01-lsp-ideation.html" class="">01. LSP Ideation</a>
+        <a href="02-crazy8s-ai.html" class="">02. Crazy 8s & AI</a>
+        <a href="03-prioritization.html" class="active">03. Prioritization</a>
+        <a href="04-interaction-design.html" class="">04. Interaction Design</a>
+        <a href="05-low-fi.html" class="">05. Low-Fi</a>
+        <a href="06-high-fi-figma.html" class="">06. High-Fi Figma</a>
+      </nav>
+    </div>
+  </header>
+  <div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <main class="container phase-section">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <div>
+        <h2>Concept Prioritization &amp; Selection</h2>
+        <p class="section-purpose">Evaluating competing design concepts systematically against weighted UX criteria to justify our final concept decision.</p>
+      </div>
+    </div>
+
+    <h3 class="sub-heading">Evaluation Criteria</h3>
+    <div class="criteria-grid">
+      <div class="criteria-item">
+        <span class="weight">25%</span>
+        <h4>User Relevance</h4>
+        <p>Does the concept address the actual needs and challenges of the target users?</p>
+      </div>
+      <div class="criteria-item">
+        <span class="weight">25%</span>
+        <h4>HMW Alignment</h4>
+        <p>How directly does the concept respond to the selected HMW statement?</p>
+      </div>
+      <div class="criteria-item">
+        <span class="weight">20%</span>
+        <h4>Usability</h4>
+        <p>Is the proposed interaction understandable, intuitive, and practical?</p>
+      </div>
+      <div class="criteria-item">
+        <span class="weight">15%</span>
+        <h4>Feasibility</h4>
+        <p>Can the team realistically design and prototype the concept within project constraints?</p>
+      </div>
+      <div class="criteria-item">
+        <span class="weight">15%</span>
+        <h4>Value / Impact</h4>
+        <p>Does the concept provide meaningful, measurable value to the intended users?</p>
+      </div>
+    </div>
+
+    <h3 class="sub-heading">Prioritization Scoring Matrix (Scale: 1 &ndash; 5)</h3>
+    <div class="table-wrapper">
+      <table class="matrix-table">
+        <thead>
+          <tr>
+            <th>Evaluation Criterion</th>
+            <th>Weight</th>
+            <th>Concept A: [Name]</th>
+            <th>Concept B: [Name]</th>
+            <th class="winner-col">Concept C: [Selected Name] &#9733;</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>User Relevance</strong></td>
+            <td>25%</td>
+            <td>4.0 (1.00)</td>
+            <td>3.5 (0.88)</td>
+            <td class="winner-col"><strong>5.0 (1.25)</strong></td>
+          </tr>
+          <tr>
+            <td><strong>HMW Alignment</strong></td>
+            <td>25%</td>
+            <td>3.5 (0.88)</td>
+            <td>4.0 (1.00)</td>
+            <td class="winner-col"><strong>5.0 (1.25)</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Usability</strong></td>
+            <td>20%</td>
+            <td>4.0 (0.80)</td>
+            <td>3.0 (0.60)</td>
+            <td class="winner-col"><strong>4.5 (0.90)</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Feasibility</strong></td>
+            <td>15%</td>
+            <td>4.5 (0.68)</td>
+            <td>3.5 (0.53)</td>
+            <td class="winner-col"><strong>4.5 (0.68)</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Value / Impact</strong></td>
+            <td>15%</td>
+            <td>3.5 (0.53)</td>
+            <td>4.0 (0.60)</td>
+            <td class="winner-col"><strong>4.8 (0.72)</strong></td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="2"><strong>Weighted Total Score (Max 5.00)</strong></td>
+            <td>3.89 / 5.00</td>
+            <td>3.61 / 5.00</td>
+            <td class="winner-col total-win">4.80 / 5.00 (Selected)</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+
+    <div class="winner-banner">
+      <div class="winner-text">
+        <span class="badge">Final Selected Concept</span>
+        <h3>Concept C: [Your Winning Concept Name]</h3>
+        <p><strong>Justification:</strong> Concept C achieved the highest weighted score (4.80/5.00) because it directly solves the core user bottleneck identified in our HMW while remaining highly feasible to prototype interactively. Unlike Concept A (which lacked collaborative visibility) and Concept B (which introduced steep onboarding friction), Concept C balances simplicity with high user impact.</p>
+      </div>
+      <div class="winner-visual">
+        <div class="placeholder-box">
+          <span>Selected Concept Summary Visual<br><code>assets/images/selected-concept.jpg</code></span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+    <div class="container">
+      <div class="page-nav">
+        <a href="02-crazy8s-ai.html" class="pager-btn">&larr; 02. Crazy 8s & AI</a>
+        <a href="04-interaction-design.html" class="pager-btn primary">04. Interaction Design &rarr;</a>
+      </div>
+    </div>
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Phase 2: Ideation &amp; Prototyping E-Portfolio</strong> &bull; Built for GitHub Pages</p>
+      <p class="footer-sub">UX Workshop: Design &amp; Prioritization &bull; [Your Team Name] &copy; 2026</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">&times;</button>
+    <div class="lightbox-content" id="lightboxContent"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

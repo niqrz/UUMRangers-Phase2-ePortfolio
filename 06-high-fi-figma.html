@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>06. High-Fidelity Prototyping (Figma) | Phase 2 UX E-Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand">UX<span>Portfolio</span> <small>Phase 2</small></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="">Overview</a>
+        <a href="01-lsp-ideation.html" class="">01. LSP Ideation</a>
+        <a href="02-crazy8s-ai.html" class="">02. Crazy 8s & AI</a>
+        <a href="03-prioritization.html" class="">03. Prioritization</a>
+        <a href="04-interaction-design.html" class="">04. Interaction Design</a>
+        <a href="05-low-fi.html" class="">05. Low-Fi</a>
+        <a href="06-high-fi-figma.html" class="active">06. High-Fi Figma</a>
+      </nav>
+    </div>
+  </header>
+  <div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <main class="container phase-section">
+    <div class="section-header">
+      <span class="section-num">06</span>
+      <div>
+        <h2>High-Fidelity Prototyping (Figma)</h2>
+        <p class="section-purpose">Translating approved wireframes into a visually consistent, accessible, and interactive digital prototype.</p>
+      </div>
+    </div>
+
+    <div class="figma-cta-box">
+      <div>
+        <span class="badge">Interactive Deliverable</span>
+        <h3>Explore the Live Figma Prototype</h3>
+        <p>Click the button to launch our interactive Figma prototype in a new tab, or inspect the walkthrough and key interaction sequences below.</p>
+      </div>
+      <a href="https://www.figma.com/" target="_blank" rel="noopener noreferrer" class="btn-primary">
+        Open Figma Prototype &nearr;
+      </a>
+    </div>
+
+    <div class="figma-embed-wrapper">
+      <div class="embed-header">
+        <span>Interactive Prototype Preview (Replace iframe src with your Figma Embed link)</span>
+      </div>
+      <div class="embed-placeholder">
+        <p>To embed live on GitHub Pages, paste your Figma embed code here:<br>
+        <code>&lt;iframe style="border: 1px solid rgba(0,0,0,0.1);" width="100%" height="520" src="https://www.figma.com/embed?embed_host=share&amp;url=YOUR_FIGMA_PROTOTYPE_URL" allowfullscreen&gt;&lt;/iframe&gt;</code></p>
+      </div>
+    </div>
+
+    <h3 class="sub-heading">Prototype Walkthrough &amp; Key Interaction Sequences</h3>
+    <div class="grid-2">
+      <div class="card">
+        <div class="placeholder-box">
+          <span>Hi-Fi Screenshot / GIF 01<br><code>assets/images/hifi-seq1.png</code></span>
+        </div>
+        <div class="card-body">
+          <span class="tag">Sequence 01</span>
+          <h4>Onboarding &amp; Workspace Setup</h4>
+          <p><strong>Interaction Details:</strong> Smooth slide transitions, smart defaults, and immediate visual feedback reduce setup time to under 30 seconds.</p>
+          <p><strong>How it Supports the User Task:</strong> Eliminates cold-start confusion and aligns directly with our HMW goal.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="placeholder-box">
+          <span>Hi-Fi Screenshot / GIF 02<br><code>assets/images/hifi-seq2.png</code></span>
+        </div>
+        <div class="card-body">
+          <span class="tag">Sequence 02</span>
+          <h4>Core Task Execution &amp; Live Feedback</h4>
+          <p><strong>Interaction Details:</strong> Interactive micro-animations, component state changes (hover, active, completed), and confirmation overlays.</p>
+          <p><strong>How it Supports the User Task:</strong> Gives users clear system status visibility and confidence that their action succeeded.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+    <div class="container">
+      <div class="page-nav">
+        <a href="05-low-fi.html" class="pager-btn">&larr; 05. Low-Fidelity Prototyping</a>
+        <a href="index.html" class="pager-btn primary">Back to Overview &rarr;</a>
+      </div>
+    </div>
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Phase 2: Ideation &amp; Prototyping E-Portfolio</strong> &bull; Built for GitHub Pages</p>
+      <p class="footer-sub">UX Workshop: Design &amp; Prioritization &bull; [Your Team Name] &copy; 2026</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">&times;</button>
+    <div class="lightbox-content" id="lightboxContent"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>04. Interaction Design | Phase 2 UX E-Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand">UX<span>Portfolio</span> <small>Phase 2</small></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="">Overview</a>
+        <a href="01-lsp-ideation.html" class="">01. LSP Ideation</a>
+        <a href="02-crazy8s-ai.html" class="">02. Crazy 8s & AI</a>
+        <a href="03-prioritization.html" class="">03. Prioritization</a>
+        <a href="04-interaction-design.html" class="active">04. Interaction Design</a>
+        <a href="05-low-fi.html" class="">05. Low-Fi</a>
+        <a href="06-high-fi-figma.html" class="">06. High-Fi Figma</a>
+      </nav>
+    </div>
+  </header>
+  <div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <main class="container phase-section">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <div>
+        <h2>Interaction Design (IA, Task Flow &amp; User Flow)</h2>
+        <p class="section-purpose">Translating the selected concept into a structured information and navigation model prior to interface production.</p>
+      </div>
+    </div>
+
+    <div class="stack-cards">
+      <div class="card flow-card">
+        <div class="flow-info">
+          <span class="tag">01 / Structure</span>
+          <h3>Information Architecture (IA) &amp; Sitemap</h3>
+          <p><strong>What information and functions does the system contain, and how are they organized?</strong></p>
+          <p>[Describe your top-level navigation modules, content hierarchy, and grouping logic—e.g., Dashboard Overview, Task Workspace, Team Sync, Notifications, and Profile Settings.]</p>
+        </div>
+        <div class="flow-diagram">
+          <div class="placeholder-box tall">
+            <span>Information Architecture / Sitemap Diagram<br><code>assets/images/ia-diagram.png</code></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card flow-card">
+        <div class="flow-info">
+          <span class="tag">02 / Goal Completion</span>
+          <h3>Task Flow Diagram</h3>
+          <p><strong>What linear steps does a user need to complete to achieve their primary goal?</strong></p>
+          <p>[Outline the core hero task from trigger to completion—e.g., 1. Open Workspace &rarr; 2. Create/Assign Milestone &rarr; 3. Set Smart Reminder &rarr; 4. Confirm Sync &rarr; 5. View Updated Progress.]</p>
+        </div>
+        <div class="flow-diagram">
+          <div class="placeholder-box tall">
+            <span>Task Flow Diagram<br><code>assets/images/task-flow.png</code></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card flow-card">
+        <div class="flow-info">
+          <span class="tag">03 / Navigation &amp; Decisions</span>
+          <h3>User Flow Diagram</h3>
+          <p><strong>How does the user navigate through actual screens, decision points, and alternative paths?</strong></p>
+          <p>[Explain screen-by-screen transitions, conditional branches (e.g., first-time vs. returning user, validation errors, confirmation modals), and exit states.]</p>
+        </div>
+        <div class="flow-diagram">
+          <div class="placeholder-box tall">
+            <span>User Flow Diagram (Screens &amp; Decision Paths)<br><code>assets/images/user-flow.png</code></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+    <div class="container">
+      <div class="page-nav">
+        <a href="03-prioritization.html" class="pager-btn">&larr; 03. Prioritization</a>
+        <a href="05-low-fi.html" class="pager-btn primary">05. Low-Fidelity Prototyping &rarr;</a>
+      </div>
+    </div>
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Phase 2: Ideation &amp; Prototyping E-Portfolio</strong> &bull; Built for GitHub Pages</p>
+      <p class="footer-sub">UX Workshop: Design &amp; Prioritization &bull; [Your Team Name] &copy; 2026</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">&times;</button>
+    <div class="lightbox-content" id="lightboxContent"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

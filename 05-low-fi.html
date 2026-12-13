@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>05. Low-Fidelity Prototyping | Phase 2 UX E-Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand">UX<span>Portfolio</span> <small>Phase 2</small></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="">Overview</a>
+        <a href="01-lsp-ideation.html" class="">01. LSP Ideation</a>
+        <a href="02-crazy8s-ai.html" class="">02. Crazy 8s & AI</a>
+        <a href="03-prioritization.html" class="">03. Prioritization</a>
+        <a href="04-interaction-design.html" class="">04. Interaction Design</a>
+        <a href="05-low-fi.html" class="active">05. Low-Fi</a>
+        <a href="06-high-fi-figma.html" class="">06. High-Fi Figma</a>
+      </nav>
+    </div>
+  </header>
+  <div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <main class="container phase-section">
+    <div class="section-header">
+      <span class="section-num">05</span>
+      <div>
+        <h2>Low-Fidelity Prototyping &amp; Screen-to-Flow Mapping</h2>
+        <p class="section-purpose">Translating approved user flows and AI-refined Crazy 8s ideas into structural wireframes.</p>
+      </div>
+    </div>
+
+    <div class="grid-3">
+      <div class="card wire-card">
+        <div class="placeholder-box">
+          <span>Wireframe 01: Home / Dashboard<br><code>assets/images/wireframe-01.png</code></span>
+        </div>
+        <div class="card-body">
+          <span class="flow-ref">Maps to User Flow Step 1.0</span>
+          <h4>Screen 01: [Dashboard Overview]</h4>
+          <p><strong>Layout &amp; Hierarchy:</strong> Top status summary, primary CTA button above the fold, and bottom navigation bar.</p>
+        </div>
+      </div>
+
+      <div class="card wire-card">
+        <div class="placeholder-box">
+          <span>Wireframe 02: Core Action<br><code>assets/images/wireframe-02.png</code></span>
+        </div>
+        <div class="card-body">
+          <span class="flow-ref">Maps to User Flow Step 2.1 &ndash; 2.3</span>
+          <h4>Screen 02: [Task Creation / Input]</h4>
+          <p><strong>Layout &amp; Hierarchy:</strong> Progressive form fields derived from AI-refined Crazy 8s sketch #2 with inline validation.</p>
+        </div>
+      </div>
+
+      <div class="card wire-card">
+        <div class="placeholder-box">
+          <span>Wireframe 03: Confirmation / Feedback<br><code>assets/images/wireframe-03.png</code></span>
+        </div>
+        <div class="card-body">
+          <span class="flow-ref">Maps to User Flow Step 3.0</span>
+          <h4>Screen 03: [Status &amp; Feedback View]</h4>
+          <p><strong>Layout &amp; Hierarchy:</strong> Visual progress indicator, confirmation toast, and quick-return navigation.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mapping-callout">
+      <h4>Screen-to-Flow Correspondence Summary</h4>
+      <p>[Insert a full annotated wireframe flow image <code>assets/images/wireframe-flow-map.png</code> or explain how every wireframe screen directly corresponds to nodes in Section 04's User Flow.]</p>
+    </div>
+  </main>
+
+    <div class="container">
+      <div class="page-nav">
+        <a href="04-interaction-design.html" class="pager-btn">&larr; 04. Interaction Design</a>
+        <a href="06-high-fi-figma.html" class="pager-btn primary">06. High-Fidelity Figma &rarr;</a>
+      </div>
+    </div>
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Phase 2: Ideation &amp; Prototyping E-Portfolio</strong> &bull; Built for GitHub Pages</p>
+      <p class="footer-sub">UX Workshop: Design &amp; Prioritization &bull; [Your Team Name] &copy; 2026</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">&times;</button>
+    <div class="lightbox-content" id="lightboxContent"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>02. Interface Ideation (Crazy 8s & AI) | Phase 2 UX E-Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="brand">UX<span>Portfolio</span> <small>Phase 2</small></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="">Overview</a>
+        <a href="01-lsp-ideation.html" class="">01. LSP Ideation</a>
+        <a href="02-crazy8s-ai.html" class="active">02. Crazy 8s & AI</a>
+        <a href="03-prioritization.html" class="">03. Prioritization</a>
+        <a href="04-interaction-design.html" class="">04. Interaction Design</a>
+        <a href="05-low-fi.html" class="">05. Low-Fi</a>
+        <a href="06-high-fi-figma.html" class="">06. High-Fi Figma</a>
+      </nav>
+    </div>
+  </header>
+  <div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <main class="container phase-section">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <div>
+        <h2>Interface Ideation (Crazy 8s &amp; AI Refinement)</h2>
+        <p class="section-purpose">Translating our emerging conceptual solution into rapid alternative interface layouts, dot-voting winners, and AI-enhanced iterations.</p>
+      </div>
+    </div>
+
+    <h3 class="sub-heading">Individual Crazy 8s &amp; Dot Voting Selection</h3>
+    <p class="helper-text">Select a team member below to inspect all 8 rapid sketches and see which concepts earned dot votes to advance.</p>
+
+    <div class="tabs" id="crazy8Tabs">
+      <button class="tab-btn active" data-tab="c8-m1">Member 1 ([Name])</button>
+      <button class="tab-btn" data-tab="c8-m2">Member 2 ([Name])</button>
+      <button class="tab-btn" data-tab="c8-m3">Member 3 ([Name])</button>
+      <button class="tab-btn" data-tab="c8-m4">Member 4 ([Name])</button>
+    </div>
+
+    <div class="tab-panel active" id="c8-m1">
+      <div class="crazy8-grid">
+        <div class="sketch-card"><span>#1</span><p>[Sketch 1 Title]</p></div>
+        <div class="sketch-card selected">
+          <div class="vote-badge">&#9733; Selected (4 Votes)</div>
+          <span>#2</span><p>[Sketch 2 Title - Selected]</p>
+        </div>
+        <div class="sketch-card"><span>#3</span><p>[Sketch 3 Title]</p></div>
+        <div class="sketch-card"><span>#4</span><p>[Sketch 4 Title]</p></div>
+        <div class="sketch-card selected">
+          <div class="vote-badge">&#9733; Selected (3 Votes)</div>
+          <span>#5</span><p>[Sketch 5 Title - Selected]</p>
+        </div>
+        <div class="sketch-card"><span>#6</span><p>[Sketch 6 Title]</p></div>
+        <div class="sketch-card"><span>#7</span><p>[Sketch 7 Title]</p></div>
+        <div class="sketch-card"><span>#8</span><p>[Sketch 8 Title]</p></div>
+      </div>
+      <p class="caption-note"><strong>Dot Voting Rationale:</strong> Sketches #2 and #5 were selected because [explain why the team voted for these layouts]. (Tip: Replace the grid above or add a full sheet photo <code>assets/images/crazy8-m1.jpg</code>).</p>
+    </div>
+
+    <div class="tab-panel" id="c8-m2">
+      <div class="crazy8-grid">
+        <div class="sketch-card"><span>#1</span><p>[Sketch 1 Title]</p></div>
+        <div class="sketch-card"><span>#2</span><p>[Sketch 2 Title]</p></div>
+        <div class="sketch-card selected">
+          <div class="vote-badge">&#9733; Selected (5 Votes)</div>
+          <span>#3</span><p>[Sketch 3 Title - Selected]</p>
+        </div>
+        <div class="sketch-card"><span>#4</span><p>[Sketch 4 Title]</p></div>
+        <div class="sketch-card"><span>#5</span><p>[Sketch 5 Title]</p></div>
+        <div class="sketch-card"><span>#6</span><p>[Sketch 6 Title]</p></div>
+        <div class="sketch-card selected">
+          <div class="vote-badge">&#9733; Selected (3 Votes)</div>
+          <span>#7</span><p>[Sketch 7 Title - Selected]</p>
+        </div>
+        <div class="sketch-card"><span>#8</span><p>[Sketch 8 Title]</p></div>
+      </div>
+      <p class="caption-note"><strong>Dot Voting Rationale:</strong> Sketches #3 and #7 stood out for [explain voting rationale].</p>
+    </div>
+
+    <div class="tab-panel" id="c8-m3">
+      <div class="crazy8-grid">
+        <div class="sketch-card selected">
+          <div class="vote-badge">&#9733; Selected (4 Votes)</div>
+          <span>#1</span><p>[Sketch 1 Title - Selected]</p>
+        </div>
+        <div class="sketch-card"><span>#2</span><p>[Sketch 2 Title]</p></div>
+        <div class="sketch-card"><span>#3</span><p>[Sketch 3 Title]</p></div>
+        <div class="sketch-card"><span>#4</span><p>[Sketch 4 Title]</p></div>
+        <div class="sketch-card"><span>#5</span><p>[Sketch 5 Title]</p></div>
+        <div class="sketch-card"><span>#6</span><p>[Sketch 6 Title]</p></div>
+        <div class="sketch-card"><span>#7</span><p>[Sketch 7 Title]</p></div>
+        <div class="sketch-card"><span>#8</span><p>[Sketch 8 Title]</p></div>
+      </div>
+      <p class="caption-note"><strong>Dot Voting Rationale:</strong> Sketch #1 offered a strong navigation pattern for [explain rationale].</p>
+    </div>
+
+    <div class="tab-panel" id="c8-m4">
+      <div class="crazy8-grid">
+        <div class="sketch-card"><span>#1</span><p>[Sketch 1 Title]</p></div>
+        <div class="sketch-card"><span>#2</span><p>[Sketch 2 Title]</p></div>
+        <div class="sketch-card"><span>#3</span><p>[Sketch 3 Title]</p></div>
+        <div class="sketch-card selected">
+          <div class="vote-badge">&#9733; Selected (4 Votes)</div>
+          <span>#4</span><p>[Sketch 4 Title - Selected]</p>
+        </div>
+        <div class="sketch-card"><span>#5</span><p>[Sketch 5 Title]</p></div>
+        <div class="sketch-card"><span>#6</span><p>[Sketch 6 Title]</p></div>
+        <div class="sketch-card"><span>#7</span><p>[Sketch 7 Title]</p></div>
+        <div class="sketch-card"><span>#8</span><p>[Sketch 8 Title]</p></div>
+      </div>
+      <p class="caption-note"><strong>Dot Voting Rationale:</strong> Sketch #4 introduced an innovative feedback widget that [explain rationale].</p>
+    </div>
+
+    <h3 class="sub-heading">AI-Supported Refinement &amp; Context-of-Use Testing</h3>
+    <div class="ai-comparison-grid">
+      <div class="card ai-card">
+        <div class="ai-stage-header">Stage 1: Original Selected Sketch</div>
+        <div class="placeholder-box">
+          <span>Original Paper Sketch<br><code>assets/images/sketch-selected-a.jpg</code></span>
+        </div>
+        <div class="card-body">
+          <h4>Concept A: [Original Sketch Name]</h4>
+          <p>Initial low-detail rough layout exploring [core screen mechanism].</p>
+        </div>
+      </div>
+
+      <div class="card ai-card highlight-border">
+        <div class="ai-stage-header accent">Stage 2: 1st AI Refinement (Elaboration &amp; Clarity)</div>
+        <div class="placeholder-box">
+          <span>AI-Refined UI Render / Structure<br><code>assets/images/ai-refined-a1.jpg</code></span>
+        </div>
+        <div class="card-body">
+          <h4>How AI Elaborated the Idea</h4>
+          <p><strong>Prompt / AI Role:</strong> Used AI to clarify visual hierarchy, suggest micro-copy, and structure component states.</p>
+          <p><strong>Improvements Made:</strong> Added clear status indicators, progressive disclosure, and accessible button grouping.</p>
+        </div>
+      </div>
+
+      <div class="card ai-card">
+        <div class="ai-stage-header dark">Stage 3: Alternative Interface Concept (Context Testing)</div>
+        <div class="placeholder-box">
+          <span>Context-Tested Variation<br><code>assets/images/ai-context-a2.jpg</code></span>
+        </div>
+        <div class="card-body">
+          <h4>Testing Against Context of Use</h4>
+          <p><strong>Scenario Tested:</strong> [e.g., One-handed mobile use while commuting / low-connectivity environment / time-pressured dashboard check].</p>
+          <p><strong>Design Adaptation:</strong> Enlarged primary touch targets, simplified step count from 5 to 3, and added offline state cues.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+    <div class="container">
+      <div class="page-nav">
+        <a href="01-lsp-ideation.html" class="pager-btn">&larr; 01. LSP Ideation</a>
+        <a href="03-prioritization.html" class="pager-btn primary">03. Concept Prioritization &rarr;</a>
+      </div>
+    </div>
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Phase 2: Ideation &amp; Prototyping E-Portfolio</strong> &bull; Built for GitHub Pages</p>
+      <p class="footer-sub">UX Workshop: Design &amp; Prioritization &bull; [Your Team Name] &copy; 2026</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">&times;</button>
+    <div class="lightbox-content" id="lightboxContent"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
