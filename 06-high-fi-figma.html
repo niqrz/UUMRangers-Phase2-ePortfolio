@@ -3,30 +3,77 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>06. High-Fidelity Prototyping (Figma) | Phase 2 UX E-Portfolio</title>
+  <title>06. High-Fidelity Prototyping (Figma) — myPlanner | myPlanner UX E-Portfolio</title>
   <link rel="stylesheet" href="styles.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 </head>
-<body>
+<body data-current-step="6">
+  <!-- Top Interactive Navigation Bar -->
   <header class="navbar" id="navbar">
     <div class="nav-container">
-      <a href="index.html" class="brand">UX<span>Portfolio</span> <small>Phase 2</small></a>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-        <span></span><span></span><span></span>
-      </button>
+      <a href="index.html" class="brand">
+        <span class="brand-icon">&#128197;</span>
+        my<span>Planner</span>
+        <small>UX Phase 2</small>
+      </a>
+
+      <div class="nav-actions">
+        <button class="cmd-trigger" id="openCmdPalette" title="Quick Jump (Ctrl+K / Cmd+K)">
+          <span>Quick Jump...</span>
+          <kbd>Ctrl K</kbd>
+        </button>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
       <nav class="nav-links" id="navLinks">
-        <a href="index.html" class="">Overview</a>
-        <a href="01-lsp-ideation.html" class="">01. LSP Ideation</a>
-        <a href="02-crazy8s-ai.html" class="">02. Crazy 8s & AI</a>
-        <a href="03-prioritization.html" class="">03. Prioritization</a>
-        <a href="04-interaction-design.html" class="">04. Interaction Design</a>
-        <a href="05-low-fi.html" class="">05. Low-Fi</a>
-        <a href="06-high-fi-figma.html" class="active">06. High-Fi Figma</a>
+        <a href="index.html" class="nav-pill " data-step="00"><span class="pill-num">00</span> Overview</a>
+        <a href="01-lsp-ideation.html" class="nav-pill " data-step="01"><span class="pill-num">01</span> LSP Ideation</a>
+        <a href="02-crazy8s-ai.html" class="nav-pill " data-step="02"><span class="pill-num">02</span> Crazy 8s & AI</a>
+        <a href="03-prioritization.html" class="nav-pill " data-step="03"><span class="pill-num">03</span> Prioritization</a>
+        <a href="04-interaction-design.html" class="nav-pill " data-step="04"><span class="pill-num">04</span> Interaction</a>
+        <a href="05-low-fi.html" class="nav-pill " data-step="05"><span class="pill-num">05</span> Low-Fi</a>
+        <a href="06-high-fi-figma.html" class="nav-pill active" data-step="06"><span class="pill-num">06</span> High-Fi Figma</a>
       </nav>
     </div>
+
+    <!-- Interactive Phase Stepper Track -->
+    <div class="stepper-bar">
+      <div class="stepper-container" id="stepperTrack">
+        <a href="index.html" class="step-node completed">
+          <span class="dot"></span><span>Overview</span>
+        </a>
+        <div class="step-line filled"></div>
+        <a href="01-lsp-ideation.html" class="step-node completed">
+          <span class="dot"></span><span>01. LSP</span>
+        </a>
+        <div class="step-line filled"></div>
+        <a href="02-crazy8s-ai.html" class="step-node completed">
+          <span class="dot"></span><span>02. Crazy 8s</span>
+        </a>
+        <div class="step-line filled"></div>
+        <a href="03-prioritization.html" class="step-node completed">
+          <span class="dot"></span><span>03. Priority</span>
+        </a>
+        <div class="step-line filled"></div>
+        <a href="04-interaction-design.html" class="step-node completed">
+          <span class="dot"></span><span>04. Flows</span>
+        </a>
+        <div class="step-line filled"></div>
+        <a href="05-low-fi.html" class="step-node completed">
+          <span class="dot"></span><span>05. Low-Fi</span>
+        </a>
+        <div class="step-line filled"></div>
+        <a href="06-high-fi-figma.html" class="step-node current">
+          <span class="dot"></span><span>06. Figma</span>
+        </a>
+      </div>
+    </div>
   </header>
+
   <div class="progress-container">
     <div class="progress-bar" id="progressBar"></div>
   </div>
@@ -35,29 +82,29 @@
     <div class="section-header">
       <span class="section-num">06</span>
       <div>
-        <h2>High-Fidelity Prototyping (Figma)</h2>
-        <p class="section-purpose">Translating approved wireframes into a visually consistent, accessible, and interactive digital prototype.</p>
+        <h2>High-Fidelity Prototyping: myPlanner (Figma)</h2>
+        <p class="section-purpose">Translating approved wireframes into a visually consistent, accessible, and interactive digital prototype built exclusively in Figma.</p>
       </div>
     </div>
 
     <div class="figma-cta-box">
       <div>
-        <span class="badge">Interactive Deliverable</span>
-        <h3>Explore the Live Figma Prototype</h3>
-        <p>Click the button to launch our interactive Figma prototype in a new tab, or inspect the walkthrough and key interaction sequences below.</p>
+        <span class="badge">Interactive Figma Prototype</span>
+        <h3>Launch myPlanner in Figma</h3>
+        <p>Experience the full interactive prototype of <strong>myPlanner</strong> in Figma, or explore the live embed and key interaction sequences below.</p>
       </div>
       <a href="https://www.figma.com/" target="_blank" rel="noopener noreferrer" class="btn-primary">
-        Open Figma Prototype &nearr;
+        Open myPlanner Figma Prototype &nearr;
       </a>
     </div>
 
     <div class="figma-embed-wrapper">
       <div class="embed-header">
-        <span>Interactive Prototype Preview (Replace iframe src with your Figma Embed link)</span>
+        <span>Interactive myPlanner Figma Embed (Replace iframe src with your Figma share link)</span>
       </div>
       <div class="embed-placeholder">
-        <p>To embed live on GitHub Pages, paste your Figma embed code here:<br>
-        <code>&lt;iframe style="border: 1px solid rgba(0,0,0,0.1);" width="100%" height="520" src="https://www.figma.com/embed?embed_host=share&amp;url=YOUR_FIGMA_PROTOTYPE_URL" allowfullscreen&gt;&lt;/iframe&gt;</code></p>
+        <p>To embed your live <strong>myPlanner</strong> prototype here, paste your Figma embed code:<br>
+        <code>&lt;iframe style="border: 1px solid rgba(0,0,0,0.1);" width="100%" height="540" src="https://www.figma.com/embed?embed_host=share&amp;url=YOUR_MYPLANNER_FIGMA_URL" allowfullscreen&gt;&lt;/iframe&gt;</code></p>
       </div>
     </div>
 
@@ -65,25 +112,25 @@
     <div class="grid-2">
       <div class="card">
         <div class="placeholder-box">
-          <span>Hi-Fi Screenshot / GIF 01<br><code>assets/images/hifi-seq1.png</code></span>
+          <span>myPlanner Sequence 01 Screenshot / GIF<br><code>assets/images/hifi-seq1.png</code></span>
         </div>
         <div class="card-body">
           <span class="tag">Sequence 01</span>
-          <h4>Onboarding &amp; Workspace Setup</h4>
-          <p><strong>Interaction Details:</strong> Smooth slide transitions, smart defaults, and immediate visual feedback reduce setup time to under 30 seconds.</p>
-          <p><strong>How it Supports the User Task:</strong> Eliminates cold-start confusion and aligns directly with our HMW goal.</p>
+          <h4>Daily Dashboard &amp; Task Prioritization</h4>
+          <p><strong>Interaction Details:</strong> Interactive tab switching between Today and Upcoming views, priority badge filtering, and smooth card transitions.</p>
+          <p><strong>How it Supports the User Task:</strong> Gives users immediate clarity on what needs attention first without visual clutter.</p>
         </div>
       </div>
 
       <div class="card">
         <div class="placeholder-box">
-          <span>Hi-Fi Screenshot / GIF 02<br><code>assets/images/hifi-seq2.png</code></span>
+          <span>myPlanner Sequence 02 Screenshot / GIF<br><code>assets/images/hifi-seq2.png</code></span>
         </div>
         <div class="card-body">
           <span class="tag">Sequence 02</span>
-          <h4>Core Task Execution &amp; Live Feedback</h4>
-          <p><strong>Interaction Details:</strong> Interactive micro-animations, component state changes (hover, active, completed), and confirmation overlays.</p>
-          <p><strong>How it Supports the User Task:</strong> Gives users clear system status visibility and confidence that their action succeeded.</p>
+          <h4>Quick Task Scheduling &amp; Completion Feedback</h4>
+          <p><strong>Interaction Details:</strong> Interactive bottom-sheet modal for adding tasks, date/reminder toggles, and animated check-off confirmation states.</p>
+          <p><strong>How it Supports the User Task:</strong> Reduces task entry friction to seconds and reinforces progress with clear visual feedback.</p>
         </div>
       </div>
     </div>
@@ -91,21 +138,69 @@
 
     <div class="container">
       <div class="page-nav">
-        <a href="05-low-fi.html" class="pager-btn">&larr; 05. Low-Fidelity Prototyping</a>
-        <a href="index.html" class="pager-btn primary">Back to Overview &rarr;</a>
+        <a href="05-low-fi.html" class="pager-btn" id="prevPageBtn">&larr; 05. Low-Fidelity Prototyping <kbd>&larr;</kbd></a>
+        <span class="kbd-hint">Tip: Use Left / Right arrow keys to navigate stages</span>
+        <a href="index.html" class="pager-btn primary" id="nextPageBtn">Back to Overview <kbd>&rarr;</kbd> &rarr;</a>
       </div>
     </div>
-  <footer class="footer">
-    <div class="container">
-      <p><strong>Phase 2: Ideation &amp; Prototyping E-Portfolio</strong> &bull; Built for GitHub Pages</p>
-      <p class="footer-sub">UX Workshop: Design &amp; Prioritization &bull; [Your Team Name] &copy; 2026</p>
-    </div>
-  </footer>
+  <!-- Floating Quick Navigation Dock -->
+  <div class="floating-dock" id="floatingDock">
+    <button class="dock-btn" id="backToTop" title="Back to Top">&uarr; Top</button>
+    <button class="dock-btn accent" id="dockPaletteBtn" title="Open Stage Menu">&#9776; Stages</button>
+  </div>
 
+  <!-- Quick Jump Command Palette Modal (Ctrl+K) -->
+  <div class="cmd-modal" id="cmdModal">
+    <div class="cmd-box">
+      <div class="cmd-header">
+        <input type="text" id="cmdSearch" placeholder="Jump to any section, diagram, or prototype..." autocomplete="off" />
+        <button id="closeCmdModal">&times;</button>
+      </div>
+      <div class="cmd-list" id="cmdList">
+        <a href="index.html" class="cmd-item" data-keywords="home overview hmw team myplanner">
+          <span class="cmd-tag">00</span>
+          <div><strong>Overview &amp; HMW Statement</strong><small>Project introduction, team details, and myPlanner roadmap</small></div>
+        </a>
+        <a href="01-lsp-ideation.html" class="cmd-item" data-keywords="lsp lego serious play conceptual design models synthesis">
+          <span class="cmd-tag">01</span>
+          <div><strong>Conceptual Design (LSP Ideation)</strong><small>Individual LEGO models, concept breakdowns &amp; synthesis</small></div>
+        </a>
+        <a href="02-crazy8s-ai.html" class="cmd-item" data-keywords="crazy 8s sketches dot voting ai refinement context testing">
+          <span class="cmd-tag">02</span>
+          <div><strong>Interface Ideation (Crazy 8s &amp; AI)</strong><small>8 sketches per member, dot votes &amp; AI iterations</small></div>
+        </a>
+        <a href="03-prioritization.html" class="cmd-item" data-keywords="prioritization matrix criteria scoring selection winner">
+          <span class="cmd-tag">03</span>
+          <div><strong>Concept Prioritization &amp; Selection</strong><small>Weighted evaluation criteria &amp; scoring matrix for myPlanner</small></div>
+        </a>
+        <a href="04-interaction-design.html" class="cmd-item" data-keywords="interaction design ia information architecture sitemap task flow user flow">
+          <span class="cmd-tag">04</span>
+          <div><strong>Interaction Design (IA &amp; Flows)</strong><small>Sitemap, linear Task Flow &amp; screen User Flow diagrams</small></div>
+        </a>
+        <a href="05-low-fi.html" class="cmd-item" data-keywords="low fidelity wireframes mapping screen layout">
+          <span class="cmd-tag">05</span>
+          <div><strong>Low-Fidelity Prototyping</strong><small>Structural wireframes &amp; screen-to-flow mapping</small></div>
+        </a>
+        <a href="06-high-fi-figma.html" class="cmd-item" data-keywords="high fidelity figma prototype interactive demo walkthrough myplanner">
+          <span class="cmd-tag">06</span>
+          <div><strong>High-Fidelity Prototyping (Figma)</strong><small>Live myPlanner Figma prototype, walkthrough &amp; sequences</small></div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal for Inspecting Images -->
   <div class="lightbox" id="lightbox">
     <button class="lightbox-close" id="lightboxClose">&times;</button>
     <div class="lightbox-content" id="lightboxContent"></div>
   </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p><strong>myPlanner</strong> &bull; Phase 2: Ideation &amp; Prototyping E-Portfolio</p>
+      <p class="footer-sub">UX Workshop: Design &amp; Prioritization &bull; Team UUMRangers &copy; 2026</p>
+    </div>
+  </footer>
 
   <script src="script.js"></script>
 </body>
