@@ -133,8 +133,9 @@ document.addEventListener('DOMContentLoaded', () => {
   if (onlyWinnersToggle) {
     onlyWinnersToggle.addEventListener('change', (e) => {
       const showOnlyWinners = e.target.checked;
-      document.querySelectorAll('.sketch-card:not(.selected)').forEach(card => {
+      document.querySelectorAll('.placeholder-box, .media-placeholder img, .flow-diagram img, .sketch-card img').forEach(el => {
         card.classList.toggle('dimmed', showOnlyWinners);
+        
       });
     });
   }

@@ -760,21 +760,23 @@ kbd {
   display: block;
 }
 
+/* Keep the grid 4 columns wide, but give portrait cards comfortable spacing */
 .crazy8-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 14px;
+  gap: 16px;
 }
 
+/* Portrait card layout */
 .sketch-card {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 10px;
-  min-height: 140px;
-  padding: 14px;
+  padding: 12px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  gap: 10px;
   position: relative;
   transition: opacity 0.2s, transform 0.2s;
 }
@@ -791,15 +793,26 @@ kbd {
 }
 
 .sketch-card p {
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   font-weight: 600;
   text-align: center;
-  margin: auto 0;
+  margin: 0;
 }
 
 .sketch-card.selected {
   border: 2px solid var(--accent);
   background: var(--accent-soft);
+}
+
+/* Portrait image (e.g., 3:4 aspect ratio, like a phone screen or folded A4 sheet) */
+.sketch-card .member-img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+  display: block;
+  cursor: pointer;
 }
 
 .vote-badge {
