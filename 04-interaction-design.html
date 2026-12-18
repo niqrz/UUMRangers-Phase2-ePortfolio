@@ -14,16 +14,14 @@
   <header class="navbar" id="navbar">
     <div class="nav-container">
       <a href="index.html" class="brand">
-        <span class="brand-icon">&#128197;</span>
-        my<span>Planner</span>
-        <small>UX Phase 2</small>
+        <span>UUMRangers</span>
       </a>
 
       <div class="nav-actions">
-        <button class="cmd-trigger" id="openCmdPalette" title="Quick Jump (Ctrl+K / Cmd+K)">
+        <!-- <button class="cmd-trigger" id="openCmdPalette" title="Quick Jump (Ctrl+K / Cmd+K)">
           <span>Quick Jump...</span>
           <kbd>Ctrl K</kbd>
-        </button>
+        </button> -->
         <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
           <span></span><span></span><span></span>
         </button>
@@ -83,49 +81,46 @@
       <span class="section-num">04</span>
       <div>
         <h2>Interaction Design (IA, Task Flow &amp; User Flow)</h2>
-        <p class="section-purpose">Translating <strong>myPlanner</strong> into a structured information and navigation model prior to interface production.</p>
+        <!-- <p class="section-purpose">Translating <strong>myPlanner</strong> into a structured information and navigation model prior to interface production.</p> -->
       </div>
     </div>
 
     <div class="stack-cards">
       <div class="card flow-card">
         <div class="flow-info">
-          <span class="tag">01 / Structure</span>
+          <!-- <span class="tag">01 / Structure</span> -->
           <h3>Information Architecture (IA) &amp; Sitemap</h3>
-          <p><strong>What information and functions does myPlanner contain, and how are they organized?</strong></p>
-          <p>[Describe myPlanner's top-level navigation modules—e.g., Today Dashboard, Calendar &amp; Schedule, Task Lists, Reminders/Notifications, and User Profile/Settings.]</p>
+          <p>The myPlanner contains 3 major features of the architecture: Schedule Smart Creation (Class Timetable Smart Sync or Add campus event manually or Planium AI bot), Schedule Personalized Adjustable (Adjust Events) and Schedule Quick View (Customize of view for the events or classes planned/scheduled).</p>
         </div>
         <div class="flow-diagram">
           <div class="placeholder-box tall">
-            <span>myPlanner Information Architecture / Sitemap<br><code>assets/images/ia-diagram.png</code></span>
+            <img src="assets/images/reverse_brainstorm.png" alt="sketch" class="member-img" />
           </div>
         </div>
       </div>
 
       <div class="card flow-card">
         <div class="flow-info">
-          <span class="tag">02 / Goal Completion</span>
+          <!-- <span class="tag">02 / Goal Completion</span> -->
           <h3>Task Flow Diagram</h3>
-          <p><strong>What linear steps does a user need to complete to achieve their primary goal in myPlanner?</strong></p>
-          <p>[Outline the core task—e.g., 1. Open myPlanner &rarr; 2. Tap "+ New Task" &rarr; 3. Enter Title, Date &amp; Priority &rarr; 4. Save &amp; Schedule &rarr; 5. View Updated Daily Timeline.]</p>
+          <p>Once the user adds the events that will be participated, the Smart Intelligence Algorithm will generate personalized schedules for the user. Later, the Smart Intelligence Algorithm will automatically verify the schedule altered by the user. Ultimately, a full, well structured schedule will be presented.</p>
         </div>
         <div class="flow-diagram">
           <div class="placeholder-box tall">
-            <span>myPlanner Task Flow Diagram<br><code>assets/images/task-flow.png</code></span>
+            <img src="assets/images/ptf.png" alt="sketch" class="member-img" />
           </div>
         </div>
       </div>
 
       <div class="card flow-card">
         <div class="flow-info">
-          <span class="tag">03 / Navigation &amp; Decisions</span>
+          <!-- <span class="tag">03 / Navigation &amp; Decisions</span> -->
           <h3>User Flow Diagram</h3>
-          <p><strong>How does the user navigate through actual screens, decision points, and alternative paths?</strong></p>
-          <p>[Explain screen-by-screen transitions, conditional branches (e.g., quick-add vs. detailed schedule, editing/completing tasks, empty states), and navigation paths.]</p>
+          <p>At first, the user will be interacted with a well structured and organized Interface Design’s Home Page. Instead of adding the events manually through a well structured form, the Planium AI bot will be assisted to generate the compatible schedule for the user based on their currently existing planned events. Later, a quick detailed schedule will be presented within personalized notification.</p>
         </div>
         <div class="flow-diagram">
           <div class="placeholder-box tall">
-            <span>myPlanner User Flow Diagram (Screens &amp; Paths)<br><code>assets/images/user-flow.png</code></span>
+           <img src="assets/images/user_flow.png" alt="user_flow" class="member-img" />
           </div>
         </div>
       </div>

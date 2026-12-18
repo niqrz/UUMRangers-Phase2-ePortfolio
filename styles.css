@@ -688,26 +688,26 @@ kbd {
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 28px;
-  display: grid;
-  grid-template-columns: 1.4fr 1fr;
-  gap: 28px;
-  align-items: center;
+  display: block; /* Full width instead of 1.4fr 1fr */
   box-shadow: var(--shadow);
 }
 
 .synthesis-content h3 {
-  margin: 10px 0 8px;
+  margin: 0 0 16px;
 }
 
 .mini-cards {
   margin-top: 18px;
-  gap: 14px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Even 2x2 grid for 4 cards */
+  gap: 16px;
 }
 
 .mini-card {
   background: var(--surface-alt);
-  padding: 16px;
+  padding: 18px;
   border-radius: 10px;
+  height: 100%; /* Equal height across each row */
 }
 
 .mini-card h5 {
@@ -1359,5 +1359,12 @@ kbd {
 
   .kbd-hint {
     display: none;
+  }
+}
+
+/* Stack into 1 column on smaller screens */
+@media (max-width: 768px) {
+  .mini-cards {
+    grid-template-columns: 1fr;
   }
 }
