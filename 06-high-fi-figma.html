@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
 </head>
 <body data-current-step="6">
   <!-- Top Interactive Navigation Bar -->
@@ -113,10 +114,18 @@
       <div class="embed-header">
         <span>Primary Interaction Flow — Video Walkthrough</span>
       </div>
-      <video controls playsinline preload="metadata" width="100%" style="max-width: 800px; border-radius: 10px; display: block; margin: 0 auto;">
-        <source src="./assets/videos/myplanner_walkthrough.mp4" type="video/mp4" />
-        Browser anda tidak menyokong paparan video ini.
-      </video>
+      <div class="embed-placeholder">
+        <iframe
+          width="800"
+          height="450"
+          style="width: 100%; max-width: 800px; aspect-ratio: 16 / 9; height: auto; border-radius: 10px; display: block; margin: 0 auto; border: 0;"
+          src="https://www.youtube.com/embed/2HkNhjvs2pk"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>
     </div>
 
     <div class="grid-2">
